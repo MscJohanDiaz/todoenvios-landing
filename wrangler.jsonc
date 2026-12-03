@@ -1,0 +1,9 @@
+// Cloudflare Workers: publica la carpeta public/ como sitio estatico, sin codigo de servidor.
+// El nombre tiene que coincidir con el del Worker creado en el panel de Cloudflare.
+{
+  "name": "todoenvios-landing",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public"
+  }
+}

@@ -6,20 +6,20 @@ Landing en HTML, CSS y JavaScript con módulos nativos. La organización actual 
 
 | Carpeta | Qué tiene | ¿Se publica? |
 |---|---|---|
-| `public/` | El sitio: `index.html`, los tres documentos legales, `css/`, `js/` y `assets/` | Sí, es la carpeta que publica Cloudflare Pages |
+| `public/` | El sitio: `index.html`, los tres documentos legales, `css/`, `js/` y `assets/` | Sí, es la carpeta que publica Cloudflare |
 | `docs/` | Notas de marca y dirección del estudio de diseño | No |
 
 Las rutas de las secciones siguientes son relativas a `public/`.
 
 ## Publicación
 
-El sitio se publica en `https://todoenvios.co` con Cloudflare Pages, conectado a este repositorio:
+El sitio se publica en `https://todoenvios.co` con un Worker de Cloudflare (archivos estáticos), conectado a este repositorio con Workers Builds:
 
+- `wrangler.jsonc` le dice al Worker que publique la carpeta `public/`. Su `name` tiene que coincidir con el nombre del Worker en el panel (`todoenvios-landing`).
 - Rama de producción: `main`.
-- Framework: ninguno. No hay comando de compilación.
-- Carpeta de salida: `public`.
+- Comando de compilación: ninguno. Comando de despliegue: `npx wrangler deploy`.
 
-Cada merge a `main` publica una versión nueva. Por defecto, Cloudflare Pages también publica una vista previa de las demás ramas, cada una en su propia dirección.
+Cada merge a `main` publica una versión nueva. Workers Builds también puede subir una versión de vista previa de las demás ramas.
 
 ## Dónde trabajar
 
