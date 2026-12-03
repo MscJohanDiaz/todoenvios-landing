@@ -1,11 +1,31 @@
-# Landing page Todoenvíos
+# Landing page TodoEnvíos
 
 Landing en HTML, CSS y JavaScript con módulos nativos. La organización actual busca facilitar el mantenimiento y una próxima migración a Ionic Angular.
+
+## Estructura del repositorio
+
+| Carpeta | Qué tiene | ¿Se publica? |
+|---|---|---|
+| `public/` | El sitio: `index.html`, `css/`, `js/` y `assets/` | Sí, es la carpeta que publica Cloudflare Pages |
+| `borradores-legales/` | Términos, protección de datos y aviso de privacidad, en borrador | No, hasta que los apruebe el abogado (ver su `README.md`) |
+| `docs/` | Notas de marca y dirección del estudio de diseño | No |
+
+Las rutas de las secciones siguientes son relativas a `public/`.
+
+## Publicación
+
+El sitio se publica en `https://todoenvios.co` con Cloudflare Pages, conectado a este repositorio:
+
+- Rama de producción: `main`.
+- Framework: ninguno. No hay comando de compilación.
+- Carpeta de salida: `public`.
+
+Cada merge a `main` publica una versión nueva. Por defecto, Cloudflare Pages también publica una vista previa de las demás ramas, cada una en su propia dirección.
 
 ## Dónde trabajar
 
 - `index.html`: contiene la página completa, incluidos sus SVG. Las secciones siguen juntas para poder trasladarlas inicialmente a una sola plantilla Angular.
-- `privacidad.html` y `terminos.html`: páginas legales con contenido pendiente de completar.
+- `../borradores-legales/`: páginas legales con contenido pendiente de completar. No se publican todavía.
 - `css/main.css`: entrada de estilos compartida. El orden de sus importaciones es importante.
 - `css/landing.css`: composición de la página, footer y reglas responsive, agrupados por bloques.
 - `css/components/`: estilos compartidos del menú, botones y acordeón; `motion.css` contiene animaciones y algunos ajustes visuales que dependen de cargarse después del landing.
@@ -18,10 +38,10 @@ Los archivos de `css/sections/` y los estilos `cards.css`, `forms.css` y `floati
 
 ## Ejecución local
 
-Desde la carpeta del proyecto, con Python instalado:
+Desde la raíz del repositorio, con Python instalado:
 
 ```sh
-python -m http.server 8080
+python -m http.server 8080 --directory public
 ```
 
 Abrir `http://localhost:8080`. Los módulos JavaScript necesitan que la página se sirva por HTTP.
