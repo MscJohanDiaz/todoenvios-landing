@@ -4,11 +4,11 @@ export const siteConfig = {
   contactEmail: "contacto@todoenvios.co",
   // Número de WhatsApp: solo dígitos, con el indicativo 57 (por ejemplo, 573001234567).
   // Provisional: el del CEO, mientras llega el número oficial. Vacío = el botón y el número no se muestran.
-  whatsappNumber: "",
+  whatsappNumber: "573028591569",
   whatsappMessage: "Hola, quiero más información sobre TodoEnvíos.",
-  // Clave de acceso de Web3Forms. Es pública por diseño (no es un secreto): llega por correo a
-  // contacto@todoenvios.co al registrar ese correo en web3forms.com. Vacía = el formulario no envía.
-  web3formsAccessKey: "",
+  // Clave de acceso de Web3Forms. Es pública por diseño (no es un secreto). Sale del formulario creado en el
+  // panel de web3forms.com, que entrega los mensajes en contacto@todoenvios.co. Vacía = el formulario no envía.
+  web3formsAccessKey: "bbfc101d-4301-49fa-a7ea-043c022a406a",
 };
 
 export function getWhatsAppUrl() {
