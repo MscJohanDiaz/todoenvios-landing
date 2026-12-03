@@ -16,7 +16,7 @@ Las rutas de las secciones siguientes son relativas a `public/`.
 El sitio se publica en `https://todoenvios.co` con un Worker de Cloudflare (archivos estáticos), conectado a este repositorio con Workers Builds:
 
 - `wrangler.jsonc` le dice al Worker que publique la carpeta `public/`. Su `name` tiene que coincidir con el nombre del Worker en el panel (`todoenvios-landing`).
-- Rama de producción: `main`.
+- Rama de producción: `main`. Tiene que ser también la rama por defecto del repositorio en GitHub, porque Cloudflare toma la rama por defecto al conectar el repo. Si un merge a `main` no se publica, revisar en el Worker: Configuración, Compilación, Control de ramas.
 - Comando de compilación: ninguno. Comando de despliegue: `npx wrangler deploy`.
 
 Cada merge a `main` publica una versión nueva. Workers Builds también puede subir una versión de vista previa de las demás ramas.
