@@ -35,6 +35,9 @@ TE5, y en `bitacora/inventario/stack-tecnologico.md`. Las sesiones de trabajo se
   Nada mas sin decidirlo: ni fuentes, ni analitica, ni scripts externos.
 - **Contacto**: correo, numero de WhatsApp y clave de Web3Forms en `public/js/config.js`, el unico lugar donde se
   cambian. El numero es provisional, el del CEO, que acepto publicarlo; se cambia por el oficial cuando llegue.
+  **WhatsApp en pausa** (`whatsappEnabled: false`, decision del usuario del 2026-12-02) mientras se configura
+  WhatsApp Business: no se ven el boton flotante ni el canal de la seccion; el numero sigue como telefono en los
+  legales. Al pasarlo a `true` vuelven los dos.
 - **Pendiente de la pagina**: el boton "Iniciar sesion", que vuelve cuando exista la plataforma.
 
 ## Marca

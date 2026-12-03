@@ -26,7 +26,7 @@ Cada merge a `main` publica una versión nueva. Workers Builds también puede su
 - `index.html`: contiene la página completa, incluidos sus SVG. Las secciones siguen juntas para poder trasladarlas inicialmente a una sola plantilla Angular.
 - `privacidad.html`, `aviso-privacidad.html` y `terminos.html`: documentos legales en versión preliminar, en revisión jurídica. Cuando llegue la versión definitiva se reemplaza su contenido y se quita el aviso de revisión.
 - `assets/images/compartir-todoenvios-v2.jpg`: la imagen que aparece al compartir el enlace (WhatsApp, redes). La genera `../herramientas/vista_previa.py` con el logo, la tipografía y una foto de la marca.
-- `js/config.js`: correo, número de WhatsApp y clave de Web3Forms. Es el único lugar donde se cambian; el número aparece en la sección de contacto, en el botón flotante y en los legales.
+- `js/config.js`: correo, número de contacto, interruptor de WhatsApp (`whatsappEnabled`) y clave de Web3Forms. Es el único lugar donde se cambian. El número aparece como teléfono en los legales y, con WhatsApp activo, en el botón flotante y la sección de contacto.
 - Formulario de contacto: `js/components/contact-form.js` lo envía a Web3Forms, que lo reenvía a contacto@todoenvios.co. Sin clave en `config.js` el formulario no envía y muestra el correo.
 - `css/main.css`: entrada de estilos compartida. El orden de sus importaciones es importante.
 - `css/landing.css`: composición de la página, footer y reglas responsive, agrupados por bloques.

@@ -2,9 +2,12 @@
 export const siteConfig = {
   brandName: "TodoEnvíos",
   contactEmail: "contacto@todoenvios.co",
-  // Número de WhatsApp: solo dígitos, con el indicativo 57 (por ejemplo, 573001234567).
-  // Provisional: el del CEO, mientras llega el número oficial. Vacío = el botón y el número no se muestran.
+  // Número de contacto: solo dígitos, con el indicativo 57 (por ejemplo, 573001234567).
+  // Provisional: el del CEO, mientras llega el número oficial. Aparece como teléfono en los documentos legales.
   whatsappNumber: "573028591569",
+  // WhatsApp en la página (botón flotante y canal de la sección de contacto). En false mientras se configura
+  // WhatsApp Business (2026-12-02); al pasarlo a true vuelven los dos.
+  whatsappEnabled: false,
   whatsappMessage: "Hola, quiero más información sobre TodoEnvíos.",
   // Clave de acceso de Web3Forms. Es pública por diseño (no es un secreto). Sale del formulario creado en el
   // panel de web3forms.com, que entrega los mensajes en contacto@todoenvios.co. Vacía = el formulario no envía.
@@ -12,6 +15,7 @@ export const siteConfig = {
 };
 
 export function getWhatsAppUrl() {
+  if (!siteConfig.whatsappEnabled) return "";
   const digits = siteConfig.whatsappNumber.replace(/\D/g, "");
   const encodedMessage = encodeURIComponent(siteConfig.whatsappMessage);
   return digits ? `https://wa.me/${digits}?text=${encodedMessage}` : "";
