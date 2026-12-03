@@ -47,3 +47,8 @@
   }
 
 }
+
+/* Lo oculto con el atributo hidden no lo muestra ninguna regla de display (botón de WhatsApp sin número). */
+[hidden] {
+  display: none !important;
+}

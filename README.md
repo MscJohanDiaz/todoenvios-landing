@@ -6,8 +6,7 @@ Landing en HTML, CSS y JavaScript con módulos nativos. La organización actual 
 
 | Carpeta | Qué tiene | ¿Se publica? |
 |---|---|---|
-| `public/` | El sitio: `index.html`, `css/`, `js/` y `assets/` | Sí, es la carpeta que publica Cloudflare Pages |
-| `borradores-legales/` | Términos, protección de datos y aviso de privacidad, en borrador | No, hasta que los apruebe el abogado (ver su `README.md`) |
+| `public/` | El sitio: `index.html`, los tres documentos legales, `css/`, `js/` y `assets/` | Sí, es la carpeta que publica Cloudflare Pages |
 | `docs/` | Notas de marca y dirección del estudio de diseño | No |
 
 Las rutas de las secciones siguientes son relativas a `public/`.
@@ -25,7 +24,9 @@ Cada merge a `main` publica una versión nueva. Por defecto, Cloudflare Pages ta
 ## Dónde trabajar
 
 - `index.html`: contiene la página completa, incluidos sus SVG. Las secciones siguen juntas para poder trasladarlas inicialmente a una sola plantilla Angular.
-- `../borradores-legales/`: páginas legales con contenido pendiente de completar. No se publican todavía.
+- `privacidad.html`, `aviso-privacidad.html` y `terminos.html`: documentos legales en versión preliminar, en revisión jurídica. Cuando llegue la versión definitiva se reemplaza su contenido y se quita el aviso de revisión.
+- `js/config.js`: correo, número de WhatsApp y clave de Web3Forms. Es el único lugar donde se cambian; el número aparece en la sección de contacto, en el botón flotante y en los legales.
+- Formulario de contacto: `js/components/contact-form.js` lo envía a Web3Forms, que lo reenvía a contacto@todoenvios.co. Sin clave en `config.js` el formulario no envía y muestra el correo.
 - `css/main.css`: entrada de estilos compartida. El orden de sus importaciones es importante.
 - `css/landing.css`: composición de la página, footer y reglas responsive, agrupados por bloques.
 - `css/components/`: estilos compartidos del menú, botones y acordeón; `motion.css` contiene animaciones y algunos ajustes visuales que dependen de cargarse después del landing.
@@ -34,7 +35,7 @@ Cada merge a `main` publica una versión nueva. Por defecto, Cloudflare Pages ta
 - `js/app.js`: inicializa las interacciones. Cada módulo comprueba si su contenido existe, porque esta entrada también se usa en las páginas legales.
 - `assets/`: imágenes, logos e iconos.
 
-Los archivos de `css/sections/` y los estilos `cards.css`, `forms.css` y `floating-actions.css` no se importan actualmente. Se conservan como material de la base anterior; editarlos no cambia la página publicada. Los módulos `contact-form.js`, `floating-actions.js`, `config.js` y `utils/validation.js` tampoco forman parte del grafo de importaciones de `app.js`. Revisar su utilidad cuando se incorporen esas funciones.
+Los archivos de `css/sections/` y los estilos `cards.css`, `forms.css` y `floating-actions.css` no se importan actualmente. Se conservan como material de la base anterior; editarlos no cambia la página publicada. El módulo `floating-actions.js` tampoco forma parte del grafo de importaciones de `app.js`. Los estilos del formulario de contacto viven en `landing.css` (bloque "Contacto"), no en `forms.css`.
 
 ## Ejecución local
 

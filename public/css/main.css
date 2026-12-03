@@ -3,11 +3,11 @@
 @import url("./variables.css?v=5");
 @import url("./typography.css?v=5");
 @import url("./layout.css?v=4");
-@import url("./utilities.css?v=4");
+@import url("./utilities.css?v=5");
 /* Controles compartidos. Los estilos propios de la página se cargan después. */
 @import url("./components/buttons.css?v=4");
 @import url("./components/navbar.css?v=8");
 @import url("./components/accordion.css?v=4");
-@import url("./landing.css?v=15");
+@import url("./landing.css?v=16");
 /* Incluye ajustes visuales sobre landing.css; mantener esta importación al final. */
 @import url("./components/motion.css?v=10");

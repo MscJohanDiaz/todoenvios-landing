@@ -14,7 +14,7 @@ TE5, y en `bitacora/inventario/stack-tecnologico.md`. Las sesiones de trabajo se
 |-------|-------|
 | Ruta | `C:\1. Repos\TodoEnvios\todoenvios-landing` |
 | Remoto | `github.com/MscJohanDiaz/todoenvios-landing` (privado) |
-| Stack | HTML, CSS y JavaScript con modulos nativos. Sin dependencias ni compilacion. Tipografia Montserrat incluida en `public/assets/fonts/` |
+| Stack | HTML, CSS y JavaScript con modulos nativos. Sin dependencias ni compilacion. Tipografia Montserrat incluida en `public/assets/fonts/`. Formulario de contacto con Web3Forms |
 | Hosting | Cloudflare Pages: rama `main`, sin comando de compilacion, carpeta de salida `public` |
 | Dominio | `todoenvios.co`: registrador Hostinger, DNS en Cloudflare |
 | Origen del codigo | El estudio de diseno, en `TodoEnviosLandingPage-Dic-2026.zip` (huella en el primer commit de contenido) |
@@ -22,16 +22,20 @@ TE5, y en `bitacora/inventario/stack-tecnologico.md`. Las sesiones de trabajo se
 
 ## Que se publica
 
-- Solo `public/`. `borradores-legales/` y `docs/` quedan en el repo y no se publican.
-- **Los documentos legales no se publican** hasta que el abogado los apruebe (pregunta AB22 de la KB). Los pasos para
-  publicarlos estan en `borradores-legales/README.md`.
-- **La pagina no recoge datos personales**: el cotizador es una demostracion y el formulario de contacto no esta
-  conectado. Antes de recoger datos (formulario, analitica con cookies, chat) tiene que estar publicada la politica de
-  datos, y lo decide el usuario.
-- **Nada de terceros sin decidirlo**: ni fuentes, ni analitica, ni scripts externos. Hoy la pagina no carga nada de
-  fuera.
-- **Pendientes de la pagina**: el canal de contacto (WhatsApp o correo de la empresa) y el boton "Iniciar sesion",
-  que vuelve cuando exista la plataforma.
+- Solo `public/`. `docs/` queda en el repo y no se publica.
+- **Los documentos legales se publican como version preliminar, en revision** (decision del usuario del 2026-12-02:
+  el abogado autorizo usar los borradores mientras los revisa, porque la pagina es para presentar a las
+  transportadoras). Llevan los datos de la sociedad y "Por definir" donde falta una decision. Cuando llegue la version
+  definitiva se reemplaza el texto y se quita el aviso de revision.
+- **Datos personales**: solo los recoge el formulario de contacto, con la casilla de autorizacion enlazada a la
+  politica. Lo recibe Web3Forms (servidores en Estados Unidos), que lo reenvia a contacto@todoenvios.co; la politica
+  lo nombra como encargado. Un recolector nuevo (analitica con cookies, otro formulario) lo decide el usuario y entra
+  primero en la politica.
+- **Terceros decididos**: Cloudflare (alojamiento) y Web3Forms (formulario, decision del usuario del 2026-12-02).
+  Nada mas sin decidirlo: ni fuentes, ni analitica, ni scripts externos.
+- **Contacto**: correo, numero de WhatsApp y clave de Web3Forms en `public/js/config.js`, el unico lugar donde se
+  cambian. El numero es provisional, el del CEO, que acepto publicarlo; se cambia por el oficial cuando llegue.
+- **Pendiente de la pagina**: el boton "Iniciar sesion", que vuelve cuando exista la plataforma.
 
 ## Marca
 

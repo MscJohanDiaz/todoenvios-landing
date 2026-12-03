@@ -1,5 +1,6 @@
 const messages = {
   valueMissing: "Este campo es obligatorio.",
+  consentMissing: "Marca la casilla para poder enviar tu mensaje.",
   typeMismatch: "Ingresa un valor con el formato correcto.",
   tooShort: "Ingresa más información para continuar.",
   default: "Revisa este campo.",
@@ -7,6 +8,7 @@ const messages = {
 
 export function getValidationMessage(field) {
   const validity = field.validity;
+  if (validity.valueMissing && field.type === "checkbox") return messages.consentMissing;
   if (validity.valueMissing) return messages.valueMissing;
   if (validity.typeMismatch) return messages.typeMismatch;
   if (validity.tooShort) return messages.tooShort;

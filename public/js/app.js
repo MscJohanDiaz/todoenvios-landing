@@ -5,6 +5,8 @@ import { initThemeToggle } from "./components/theme-toggle.js";
 import { initComparison, initQuoteNavigation } from "./components/comparison.js?v=2";
 import { initMotionEffects } from "./components/motion-effects.js";
 import { bindAnalyticsEvents } from "./utils/analytics.js";
+import { initContactChannels } from "./components/contact-channels.js";
+import { initContactForm } from "./components/contact-form.js";
 
 // Las tres páginas comparten esta entrada. Cada inicializador comprueba si existe su contenido.
 document.addEventListener("DOMContentLoaded", () => {
@@ -17,4 +19,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initMotionEffects();
   updateCurrentYear();
   bindAnalyticsEvents();
+  initContactChannels();
+  initContactForm();
 });
