@@ -15,7 +15,7 @@ TE5, y en `bitacora/inventario/stack-tecnologico.md`. Las sesiones de trabajo se
 | Ruta | `C:\1. Repos\TodoEnvios\todoenvios-landing` |
 | Remoto | `github.com/MscJohanDiaz/todoenvios-landing` (privado) |
 | Stack | HTML, CSS y JavaScript con modulos nativos. Sin dependencias ni compilacion. Tipografia Montserrat incluida en `public/assets/fonts/`. Formulario de contacto con Web3Forms |
-| Hosting | Worker de Cloudflare con archivos estaticos (`wrangler.jsonc` publica `public/`), conectado al repo con Workers Builds: rama `main`, sin comando de compilacion, despliegue `npx wrangler deploy`. Pages ya no aparece para proyectos nuevos en el panel (2026-12-02) |
+| Hosting | Worker de Cloudflare con archivos estaticos (`wrangler.jsonc` publica `public/`), conectado al repo con Workers Builds: rama de produccion `main` (y rama por defecto en GitHub), sin comando de compilacion, despliegue `npx wrangler deploy`. Pages ya no aparece para proyectos nuevos en el panel (2026-12-02) |
 | Dominio | `todoenvios.co`: registrador Hostinger, DNS en Cloudflare |
 | Origen del codigo | El estudio de diseno, en `TodoEnviosLandingPage-Dic-2026.zip` (huella en el primer commit de contenido) |
 | Regimen | **Trabajo normal**: se edita y se publica (decision del usuario, 2026-12-02) |
