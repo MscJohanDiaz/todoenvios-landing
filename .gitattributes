@@ -1,0 +1,9 @@
+# Finales de linea: LF en el repo, el disco lo decide cada maquina (mismo criterio que la KB y NOESIA).
+* text=auto
+
+# Binarios declarados: que la heuristica no tenga que adivinar.
+*.png  binary
+*.jpg  binary
+*.webp binary
+*.ttf  binary
+*.zip  binary
